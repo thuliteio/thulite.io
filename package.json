@@ -29,7 +29,7 @@
     "pagefind": "^1.5.2",
     "portless": "^0.15.6",
     "prettier": "^3.9.9",
-    "vite": "^8.3.3"
+    "vite": "^8.3.7"
   },
   "engines": {
     "node": ">=24.16.0"
